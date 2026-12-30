@@ -25,7 +25,7 @@ async-compression = { version = "0.4", features = ["tokio", "gzip", "zstd"] }
 async-walkdir = "2.0"
 async_zip = { version = "0.0.19", features = ["deflate", "tokio"] }
 axum = { version = "0.8", features = ["macros", "multipart"] }
-axum-server = "0.8"
+axum-server = "0.9"
 cfg-if = "1"
 chrono = "0.4"
 chrono-humanize = "0.2"
@@ -35,7 +35,7 @@ console_error_panic_hook = "0.1"
 console_log = "1"
 futures = "0.3"
 http = "1.1"
-if-addrs = "0.15"
+if-addrs = "0.16"
 include-flate = { version = "0.3", default-features = false, features = [
   "zstd",
 ] }
@@ -43,7 +43,7 @@ log = "0.4"
 nucleo = "0.5"
 port_check = "0.3"
 qr_code = "2.0"
-rfd = { version = "0.17", default-features = false, features = ["xdg-portal"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
 rust-embed = { version = "8.4", features = ["mime-guess", "compression"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
